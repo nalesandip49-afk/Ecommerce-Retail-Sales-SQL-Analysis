@@ -41,17 +41,17 @@ The original dataset is included as `SQL - Retail Sales Analysis.csv`.
 - Common Table Expressions (CTEs) and subqueries (where used in the project)
 
 ## Repository Files
-- `README.md` — Project documentation
-- `SQL - Retail Sales Analysis.csv` — Original dataset
-- `Retail_Sales_Analysis.sql` — SQL analysis script (to be added)
+1. `README.md` — Project documentation
+2. `SQL - Retail Sales Analysis.csv` — Original dataset
+3. `Retail_Sales_Analysis.sql` — SQL analysis script containing the data preparation and business analysis queries
 
 ## How to Run
 1. Open PostgreSQL or another SQL environment compatible with the script.
-2. Create/import the dataset table using the SQL script.
-3. Run the data preparation and analysis queries in sequence.
+2. Import the CSV dataset into your SQL environment and create the required table.
+3. Open `Retail_Sales_Analysis.sql` and run the data preparation and analysis queries in sequence.
 
 ## Notes
-The source dataset column is spelled `quantiy`; queries should use that exact name unless the column is renamed in the SQL script. The SQL script will preserve the original project queries and their numbering.
+The source dataset column is spelled `quantiy`; queries should use that exact name unless the column is renamed in the SQL script. The SQL script contains the project's numbered queries.
 
 ## Author
 Sandip Sopan Nale
