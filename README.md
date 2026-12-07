@@ -1,0 +1,57 @@
+# E-commerce Retail Sales Analysis Using SQL
+
+## Project Overview
+This project analyzes retail transaction data using SQL to identify sales trends, customer purchasing patterns, product category performance, and profitability insights.
+
+## Dataset
+The dataset contains 2,000 retail transactions and 11 columns.
+
+| Column | Description |
+|---|---|
+| transactions_id | Unique transaction identifier |
+| sale_date | Date of transaction |
+| sale_time | Time of transaction |
+| customer_id | Customer identifier |
+| gender | Customer gender |
+| age | Customer age |
+| category | Product category |
+| quantiy | Quantity purchased (source column spelling) |
+| price_per_unit | Price per unit |
+| cogs | Cost of goods sold |
+| total_sale | Total transaction sales |
+
+The original dataset is included as `SQL - Retail Sales Analysis.csv`.
+
+## Project Objectives
+- Inspect and understand the retail sales dataset.
+- Clean and prepare the data for analysis.
+- Explore transaction, customer, category, and sales information.
+- Answer 35 business questions using SQL.
+- Derive insights about revenue, customer behavior, product categories, and sales patterns.
+
+## SQL Skills Demonstrated
+- Database and table creation
+- Data inspection and cleaning
+- Filtering with `WHERE`
+- Aggregations using `SUM`, `COUNT`, and `AVG`
+- Grouping with `GROUP BY` and filtering groups with `HAVING`
+- Sorting and limiting results
+- Conditional logic with `CASE`
+- Date and time analysis
+- Common Table Expressions (CTEs) and subqueries (where used in the project)
+
+## Repository Files
+- `README.md` — Project documentation
+- `SQL - Retail Sales Analysis.csv` — Original dataset
+- `Retail_Sales_Analysis.sql` — SQL analysis script (to be added)
+
+## How to Run
+1. Open PostgreSQL or another SQL environment compatible with the script.
+2. Create/import the dataset table using the SQL script.
+3. Run the data preparation and analysis queries in sequence.
+
+## Notes
+The source dataset column is spelled `quantiy`; queries should use that exact name unless the column is renamed in the SQL script. The SQL script will preserve the original project queries and their numbering.
+
+## Author
+Sandip Sopan Nale
