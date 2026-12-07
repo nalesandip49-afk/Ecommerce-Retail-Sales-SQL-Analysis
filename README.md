@@ -45,6 +45,9 @@ The original dataset is included as `SQL - Retail Sales Analysis.csv`.
 2. `SQL - Retail Sales Analysis.csv` — Original dataset
 3. `Retail_Sales_Analysis.sql` — SQL analysis script containing the data preparation and business analysis queries
 
+## Project Folder
+The complete project is also organized under [`Projects/Ecommerce-Retail-Sales-SQL-Analysis/`](Projects/Ecommerce-Retail-Sales-SQL-Analysis/), including its documentation, original dataset, and SQL analysis script.
+
 ## How to Run
 1. Open PostgreSQL or another SQL environment compatible with the script.
 2. Import the CSV dataset into your SQL environment and create the required table.
